@@ -1,0 +1,31 @@
+DEMO RESUME - FICTIONAL SAMPLE DATA
+
+Alex Morgan
+Full Stack Developer
+Email: alex.morgan@example.com | Phone: 000-000-0000
+
+PROFILE
+Full Stack Developer with 3 years of experience building web applications and REST APIs.
+
+TECHNICAL SKILLS
+- Python, JavaScript, TypeScript
+- React, Node.js, Express
+- PostgreSQL, MongoDB
+- Git, Docker, basic AWS
+
+EXPERIENCE
+Software Developer | Northstar Demo Systems | 2023-2026
+- Built REST APIs using Node.js and Express.
+- Wrote Python scripts to automate data cleanup and report generation.
+- Improved API response time by reviewing database queries and adding indexes.
+- Worked with QA and product teams to investigate defects.
+
+PROJECTS
+Inventory Dashboard
+- Developed a React dashboard backed by a PostgreSQL database.
+- Added role-based access and CSV export.
+
+EDUCATION
+B.Sc. Computer Science | Demo State University | 2022
+
+Note: This resume is fictional and is supplied only for testing the assignment.

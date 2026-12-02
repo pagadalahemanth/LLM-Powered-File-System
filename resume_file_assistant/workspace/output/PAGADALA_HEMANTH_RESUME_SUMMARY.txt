@@ -1,0 +1,35 @@
+**PAGADALA HEMANTH**  
+Bengaluru, India | Open to Relocate  
++91 6302299227 | pagadalahemanth07@gmail.com  
+LinkedIn: https://www.linkedin.com/in/hemanth-pagadala-a9a9951b8/  
+GitHub: https://github.com/pagadalahemanth  
+
+**PROFESSIONAL SUMMARY**  
+Software Engineer with over 2.5 years of experience in AI systems and backend development. Skilled in building scalable backend architectures and high-throughput microservices, with a strong foundation in Python, FastAPI, Node.js, and PostgreSQL. Experienced in designing production RAG (Retrieval-Augmented Generation) pipelines and optimizing latency in Agile environments.
+
+**PROFESSIONAL EXPERIENCE**  
+- **Associate Consultant at KPMG Assurance and Consulting Services LLP (Sep 2026 – Present)**  
+  - Architected an internal RAG-powered Conversational Assistant for procurement workflows.  
+  - Developed an automated document ingestion pipeline using Python and FastAPI.  
+  - Implemented semantic caching and reduced LLM token costs by 35%.  
+  - Designed enterprise-grade output schemas and ensured data compliance.  
+  - Developed procurement applications using Node.js, TypeScript, and PostgreSQL.
+
+- **Junior Developer at Mynd Solutions (Jan 2024 – Sep 2026)**  
+  - Developed full-stack features for an enterprise procurement platform.  
+  - Collaborated with Agile teams on feature development and production support.
+
+**EDUCATION**  
+- Bachelor of Technology in Computer Science, Kammavari Sangha Institute of Technology, Bengaluru, Karnataka, India (7.5 CGPA)  
+- Intermediate in MPC, Sai Natha Jr College (96.1%)  
+- Full Stack Software Engineering, NIIT Stack Route (Aug 2022 - Mar 2023)
+
+**TECHNICAL SKILLS**  
+- Languages: Python, JavaScript, TypeScript  
+- Frameworks: FastAPI, Node.js, Express.js, React  
+- Databases: PostgreSQL, MongoDB, MySQL  
+- Tools: Docker, AWS, CI/CD, Git  
+- Concepts: Microservices, API Security, System Design, Agile methodologies  
+
+**KEY PROJECTS**  
+- Developed a Python-Based Product Material Costing Engine and a Restaurant Management System.

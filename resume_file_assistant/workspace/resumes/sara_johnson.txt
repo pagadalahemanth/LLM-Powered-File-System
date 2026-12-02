@@ -1,0 +1,31 @@
+DEMO RESUME - FICTIONAL SAMPLE DATA
+
+Sara Johnson
+Junior Machine Learning Engineer
+Email: sara.johnson@example.com | Phone: 000-000-0000
+
+PROFILE
+Entry-level Machine Learning Engineer interested in practical NLP and predictive analytics.
+
+TECHNICAL SKILLS
+- Python, SQL
+- pandas, NumPy, scikit-learn
+- Data cleaning, feature engineering, model evaluation
+- Git, Jupyter Notebook
+
+EXPERIENCE
+Machine Learning Intern | Example Analytics Lab | 2025-2026
+- Prepared tabular datasets using Python and pandas.
+- Trained basic classification models with scikit-learn.
+- Compared model performance using precision, recall, and F1-score.
+- Documented experiments and shared findings with the engineering team.
+
+PROJECTS
+Customer Churn Prediction
+- Built a small classification workflow using sample customer data.
+- Compared logistic regression and decision tree models.
+
+EDUCATION
+B.Tech Information Technology | Example College | 2025
+
+Note: This resume is fictional and is supplied only for testing the assignment.
